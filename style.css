@@ -1,0 +1,153 @@
+body{
+
+    margin:0;
+    padding:0;
+
+    background:#f3f3f3;
+
+    font-family:Arial,sans-serif;
+}
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:30px;
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+.paste-box{
+
+    background:white;
+
+    border:3px dashed #777;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    font-size:22px;
+
+    color:#666;
+
+    margin-bottom:20px;
+}
+
+button{
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#222;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+}
+
+button:hover{
+
+    opacity:0.85;
+}
+
+.preview{
+
+    margin-top:25px;
+
+    text-align:center;
+}
+
+.preview img{
+
+    max-width:100%;
+
+    border-radius:20px;
+
+    box-shadow:0 0 10px rgba(0,0,0,0.12);
+}
+
+.loading{
+
+    margin-top:20px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    color:#444;
+}
+
+.result-container{
+
+    margin-top:30px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fill,minmax(220px,1fr));
+
+    gap:20px;
+}
+
+.word-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+
+.word{
+
+    font-size:36px;
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+}
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+}
+
+.small-btn{
+
+    flex:1;
+
+    padding:10px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#444;
+
+    color:white;
+
+    cursor:pointer;
+}

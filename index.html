@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        HSK Pinyin OCR
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>
+            📘 HSK Pinyin OCR
+        </h1>
+
+        <div class="paste-box">
+
+            📋 กด Win + Shift + S  
+            แล้ว Ctrl + V
+
+            <br><br>
+
+            ⚠️ ครอปเฉพาะ "คอลัมน์พินอิน"
+
+        </div>
+
+        <button id="scanBtn">
+            OCR Scan
+        </button>
+
+        <div class="preview">
+
+            <img id="previewImage">
+
+        </div>
+
+        <div id="loading" class="loading"></div>
+
+        <h2>
+            Detected Pinyin
+        </h2>
+
+        <div
+            id="resultContainer"
+            class="result-container"
+        ></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
